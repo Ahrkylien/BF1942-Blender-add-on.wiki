@@ -1,10 +1,11 @@
 Welcome to the BF1942-Blender-add-on wiki!\
-For now I'll add a list of MaterialIDs:
+For now I'll add a list of MaterialIDs:\
+[extra info](https://bfmods.com/viewtopic.php?f=6&t=18144)
 ### Terrain			
 0	Default	also water?	\
 1	Water		\
-2	Dry grass		\
-3	Juicy grass		\
+2	Dry Grass (yellow)		\
+3	Juicy Grass (Green)		\
 4	Dry dirt		\
 5	Wet dirt		\
 6	Mud		\
@@ -19,91 +20,100 @@ For now I'll add a list of MaterialIDs:
 15	Paved road		
 ### Armor			
 39			\
-40			\
-41			\
-42			\
-43			\
-44			\
-45	planes?		\
-46	ARMOR		\
-47	ARMOR		\
-48	ARMOR		\
-49	ARMOR		\
-50	ARMOR		\
-51	ARMOR		\
-52	ARMOR		\
-53	ARMOR		\
-54	ARMOR		\
-55			\
-56			\
-57			\
-58			\
-59			\
-60	planes?		\
-61	planes?		\
-62	planes?		\
-63			\
-64			\
+40	Infantry target		\
+41	Infantry target		\
+42	Infantry target		\
+43	scout cars target		\
+44	scout cars target		\
+45	Light Vehicle target		\
+46	Light Vehicle target		\
+47	Light Vehicle target		\
+48	Light Vehicle target		\
+49	Light Vehicle target		\
+50	Heavy Vehicle target		\
+51	Heavy Vehicle target		\
+52	Heavy Vehicle target		\
+53	Heavy Vehicle target		\
+54	Heavy Vehicle target		\
+55	Ship target		\
+56	Ship target		\
+57	Ship target		\
+58	Ship target		\
+59	Ship target		\
+60	Planes target		\
+61	Planes target		\
+62	Planes target		\
+63	Planes target		\
+64	Planes target		\
 65			\
 66			\
 67			\
 68			\
 69			
 ### Grenades			
-70			\
-71			
+70			
 ### Ptboat Armor			
-72	ARMOR		
+72	ARMOR		\
+73	Ptboat target		
 ### Basic Materials			
 79			\
-80		wood (bridge)	\
-81		wood (hut, church benches)	\
-82			\
-83			\
-84		church bell	\
-85			\
-86			\
-87			\
-88		stone wall (below bridge)	\
+80	Solid Wood	wood (bridge)	\
+81	Wood	wood (hut, church benches)	\
+82	Thin Wood		\
+83	Hollow Wood		\
+84	Solid Metal	church bell	\
+85	Metal		\
+86	Thin Metal		\
+87	Hollow Metal		\
+88	Solid Stone (Rock)	stone wall (below bridge)	\
 89			\
 90		special material! Only has collision with PCOs not with bullets etc. Used in windows	\
 91			\
-92			\
-93			\
-94			\
-95			
+92	Concrete		\
+93	Reinforced Concrete		\
+94	Flesh		\
+95	Rubber		
 ### Building Materials			
 96	Stone stairs	special Friction,Elasticity,Resistance	\
 97	Wood stairs	special Friction,Elasticity,Resistance	\
 98	Iron stairs	special Friction,Elasticity,Resistance	\
 99		anti glitch? (church)	\
-100			\
-101		church inside wall	\
-102		stone wall	\
-103			\
-104		europe  roof	\
-105			\
-106			\
-107		\
-108			\
-109			\
-110			\
-111			\
-112			\
-113			\
-114			\
-115			\
-116			\
-117		wood (church inside balcon)	\
-118		church floor	\
-119		glass window church	\
+100	Exterior Stone Wall		\
+101	Interior Stone Wall	church inside wall	\
+102	Exterior brick Wall	stone wall	\
+103	Interior brick Wall		\
+104	Exterior wooden Wall	europe  roof	\
+105	Interior wooden Wall		\
+106	Wooden Fence		\
+107	Sandbags		\
+108	Grate		\
+109	Wooden Fence		\
+110	Wire Fence		\
+111	Grated Fence		\
+112	Mesh Fence		\
+113	Bamboo Exterior wall		\
+114	Bamboo Interior wall		\
+115	Bamboo Fence		\
+116	Bamboo Fence		\
+117	Wooden Floor	wood (church inside balcon)	\
+118	Stone Floor	church floor	\
+119	Glass Pane	glass window church	\
 120	barbwire		\
-165			\
-166			\
+160			\
+161			\
+162			\
+163			\
+164			\
+165	Tree Trunk		\
+166	Tree Trunk		\
+167			\
 178			\
-192			\
-193			\
-195			
+190	Wooden door		\
+191	Metal Door		\
+192	Wooden Ladder		\
+193	Metal Ladder		\
+194	Switch\control panel		\
+195	Climbing net		
 ### SPLASH DAMAGE			
 199			\
 200			\
