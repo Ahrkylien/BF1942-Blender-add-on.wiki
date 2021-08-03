@@ -64,7 +64,7 @@ For now I'll add a list of MaterialIDs:\
 84	Solid Metal	church bell	\
 85	Metal		\
 86	Thin Metal		\
-87	Hollow Metal		\
+87	Hollow Metal (hangar roof)		\
 88	Solid Stone (Rock)	stone wall (below bridge)	\
 89			\
 90		special material! Only has collision with PCOs not with bullets etc. Used in windows	\
