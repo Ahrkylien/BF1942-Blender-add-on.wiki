@@ -25,7 +25,7 @@ For now I'll add a list of MaterialIDs:\
 42	Infantry target		\
 43	scout cars target		\
 44	scout cars target		\
-45	Light Vehicle target		\
+45	Light Vehicle target (propeller Yak9)		\
 46	Light Vehicle target		\
 47	Light Vehicle target		\
 48	Light Vehicle target		\
@@ -40,10 +40,10 @@ For now I'll add a list of MaterialIDs:\
 57	Ship target		\
 58	Ship target		\
 59	Ship target		\
-60	Planes target		\
-61	Planes target		\
+60	Planes target (cockpit+engine Yak9, SBD & tail SBD & engine Spitfire)		\
+61	Planes target (main material Yak9, SBD, Spitfire & cockpit Spitfire)		\
 62	Planes target		\
-63	Planes target		\
+63	Planes target (tail Yak9, Spitfire)		\
 64	Planes target		\
 65			\
 66			\
