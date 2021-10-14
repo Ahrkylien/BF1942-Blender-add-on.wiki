@@ -1,5 +1,4 @@
-Welcome to the BF1942-Blender-add-on wiki!\
-For now I'll add a list of MaterialIDs:\
+Here is a list of MaterialIDs:\
 [extra info](https://bfmods.com/viewtopic.php?f=6&t=18144)
 ### Terrain			
 0	Default	also water?	\
