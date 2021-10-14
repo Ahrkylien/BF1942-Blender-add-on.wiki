@@ -1,5 +1,5 @@
 # BF1942-Blender-add-on Usage
-On this page I will explain how to use the different features of the add-on\
+On this page I will explain how to use the different features of the add-on
 ## Installation:
 - download the add-on zip: https://github.com/Ahrkylien/BF1942-Blender-add-on/archive/refs/heads/main.zip
 - open Blender
