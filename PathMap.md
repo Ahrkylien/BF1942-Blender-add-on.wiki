@@ -1,5 +1,6 @@
 You can PathMap your terrain in Blender by creating a new texture (4096x4096 pixels) and attaching that texture to the terrain material.\
-Go to the Texture Paint tab and make sure your tool has the following properties:
+So, select your terrain object and go to the `Shading` tab. Create a material if none exists and a attach an `Image Texture` node to the `Base Color` of the `Principled BSDF` node. Then click on `New` (in your `Image Texture` node). Make it 4096x4096 pixels and press `OK`. Change the `Interpolation` value from `Linear` to `Closest`.\
+Go to the `Texture Paint` tab and make sure your tool has the following properties:
 * Radius: whatever fits
 * Strength: 1
 * Blend: Mix
