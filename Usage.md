@@ -50,12 +50,12 @@ Scroll all the way down in the bf1942 menu to the Level Editing section.
 There you will have to add the `Battlefield 1942` folder to the first input field (`Base Folder`).
 1. Click on `Select Level` if you want to edit/import an existing Level. For now there is no build-in function to create a level from scratch.
 1. Press `Load Files`. This might take a while, especially if you are editing a MOD.
-1. Now you can see more options below `Load Files`. Click on `Import (Tree)Meshes`. This will take a very long time. For me it takes 20 minutes to load the standard game. It might even say that it is not responding. But you can ignore this message, just wait.
-	* If you want meshes to show the textures in Blender you will have to select the texture folder in `Scene Settings` all the way at the top of the bf1942 menu.
-1. After importing the meshes you can hide them all via the top right menu where all objects are listed.
+1. Now you can see more options below. Click on `Import Heightmap` if you are editing a map. This takes a short while.
+1. If you know what you are doing and you want to improve future workflow press `Pre-Load Meshes`. This will take a very long time. For me it takes 20 minutes to load the standard game. It might even say that it is not responding. But you can ignore this message, just wait. I advice skipping this step.
+	* After importing the meshes you can hide them all via the top right menu where all objects are listed.
 1. Click on `Import Static Objects` if you are editing a map. This takes a short while.
 1. Now can add extra Static Objects via `Add new Static Object`.
-	* For conveniently using this you will have import the terrain FIRST. You can find how to do this in the tutorial above.
+	* For conveniently using this you will have import a terrain FIRST.
 1. Click `Export Static Objects` to export all static objects to the `staticObjects.con` file in you map folder.
 	* All Blender objects inside the `bf42_static_objects` collection will be exported with the name given there.
 1. Click `Export Light Maps` to generate Lightmaps which will be exported to the `ObjectLightmaps` folder in your map folder.
