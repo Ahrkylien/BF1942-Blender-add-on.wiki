@@ -2,6 +2,8 @@
 _The following is all in local (blender) coordinates to the climbable mesh:_\
 Normals do not influence the side on which you climb.\
 You always climb facing the positive y axis.\
+You always climb at y = 0. (So you might get teleported to that position)\
+Your x position does not get teleported.\
 When touching a face while being **below** z = 0 you must be facing towards the **positive** y to be able to climb.\
 When touching a face while being **above** z = 0 you must be facing towards the **negative** y to be able to climb.
 
